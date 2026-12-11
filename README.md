@@ -1,4 +1,5 @@
 # VeriClaim - tri explicable et traçable des sinistres automobile
+Accéder à l'interface Streamlit (https://hackshield-graduate-hackathon-2026-data-ai-challenge-4cjy6qfay.streamlit.app/)
 
 VeriClaim reçoit un dossier de sinistre automobile (formulaire, devis de réparation, photos de dommages, police d'assurance) et produit un **projet de décision destiné à un humain** : une décision de couverture, un routage (automatique / revue humaine / revue fraude), un indice de risque de fraude explicable, un projet de lettre, et la liste des preuves et des clauses du contrat sur lesquelles repose chaque conclusion.
 
